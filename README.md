@@ -19,6 +19,10 @@
 資金調達はK-NIC( https://www.k-nic.jp/program/12097/ )を参考にする
 
 ## 気になる論文
+
+2. [まず最初にやること・読む本](https://techbookfest.org/product/gYKKXa0gFGc57GG9fRURqB?productVariantID=v8Ze7earE3cC8DkbQsmdK2)
+
+
 1. Diffusion Policy
 https://arxiv.org/abs/2303.04137
 
@@ -57,6 +61,8 @@ https://arxiv.org/abs/2408.15237
 6.  [世界モデル](https://arxiv.org/pdf/2603.19312)
    
 6.  [量子強化学習(量子機械学習)](https://item.rakuten.co.jp/bookfan/bk-4910558322/?ultra_crid=bk-4910558322&scid=s_kwa_pla_unpaid_209183&srsltid=AY6E961RxW59Qn_2PMnXBF_9BPNBcV6HyOrsDQTWFrHd3vJ_anptJdsnpjI)
+
+
 
 # Gachi-Gachi
 完全自動化できない非定型作業の現場で、『邪魔になる・調整が面倒』せいで定着しない既存スーツの欠陥をなくし、熟練者の“体を壊さない動き方”を未経験者にも違和感なく再現・定着させること。
