@@ -20,7 +20,7 @@
 
 ## 気になる論文
 
-2. [まず最初にやること・読む本](https://techbookfest.org/product/gYKKXa0gFGc57GG9fRURqB?productVariantID=v8Ze7earE3cC8DkbQsmdK2)
+1. [まず最初にやること・読む本](https://techbookfest.org/product/gYKKXa0gFGc57GG9fRURqB?productVariantID=v8Ze7earE3cC8DkbQsmdK2)
 
 
 1. Diffusion Policy
