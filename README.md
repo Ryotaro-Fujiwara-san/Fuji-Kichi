@@ -58,6 +58,9 @@ https://arxiv.org/abs/2408.15237
    
 6.  [量子強化学習(量子機械学習)](https://research.smeai.org/quantum-reinforcement-learning-semantic-extension-symbol-grounding/)
 
+# Gachi-Gachi
+非侵襲型BMI・筋電位・姿勢センサーから人間の運動意図をリアルタイムに推定し、AIによって動作を先読みして最適な補助力を自動制御する、介護・物流分野向け次世代パワードスーツ技術
+
 
 ## 最優先でやるもの
 
