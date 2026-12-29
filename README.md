@@ -28,10 +28,6 @@
 
 1. [最後に読むこと(VLA)](https://huggingface.co/spaces/herooooooooo/vla-from-scratch#:~:text=4%20Teleoperation%20data%20and%20imitation%20learning.%20*,flow%20matching%20(flagship)%2015%20Mixed%2Dlayer%20KV%2Dcache%20attention.)
 
-
-
-3. 〜最新バージョンまで
-https://arxiv.org/abs/2410.24164
 4. UniSkill
 https://arxiv.org/abs/2505.08787
 5. 3DFlowAction
@@ -59,8 +55,6 @@ https://github.com/SakanaAI/continuous-thought-machines
 https://arxiv.org/abs/2408.15237
 
 5.  https://www.alphaxiv.org/ja/abs/2611.32654
-
-6.  [世界モデル](https://arxiv.org/pdf/2603.19312)
    
 6.  [量子強化学習(量子機械学習)](https://item.rakuten.co.jp/bookfan/bk-4910558322/?ultra_crid=bk-4910558322&scid=s_kwa_pla_unpaid_209183&srsltid=AY6E961RxW59Qn_2PMnXBF_9BPNBcV6HyOrsDQTWFrHd3vJ_anptJdsnpjI)
 
