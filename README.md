@@ -69,7 +69,7 @@ https://arxiv.org/abs/2408.15237
 
 全て英語でアウトプット
 
-(Python 3 エンジニア認定データ分析試験,G検定,E資格,R検定)
+(Python 3 エンジニア認定データ分析試験,G検定,E資格)
 
 ①これをメインに最優先で終わらせる(2027/6ヶ月)
 https://ai-academy.deepsquare.deloitte.jp/courses/ai-engineer-set/
@@ -85,8 +85,6 @@ https://study-ai.com/generalist/
 ④2027/8月にE資格模擬試験を受けて本番に挑戦
 [JDLA E資格 問題集｜全120問【2026年版・無料】ディープラーニングエンジニア試験対策 | サキトの花](https://sakitoo.com/jdla-e-shikaku-mondaishu/)
 
-隙間時間にR検定(ロボットスペシャリスト C1) (いつでも受講可能/自学習)
-https://robotmate-hub.com/r-certification/
 
 
 　
