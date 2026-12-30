@@ -2,6 +2,7 @@
 
 int-info.com/index.php/journal/
 
+https://forbesjapan.com/articles/detail/86692?read_more=1
 
 
 
