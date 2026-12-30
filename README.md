@@ -1,9 +1,7 @@
 # 研究開発・起業をする上で心がけること
 
-int-info.com/index.php/journal/
-
-https://forbesjapan.com/articles/detail/86692?read_more=1
-
+論文博士を目指す！
+可能な限り新規性のある研究を目指す！
 
 
 # Kichi-Kichi
