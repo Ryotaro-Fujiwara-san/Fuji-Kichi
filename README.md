@@ -77,6 +77,7 @@ https://arxiv.org/abs/2408.15237
 
 6.  [行動の前に「頭の中で先読み・探索」する推論型VLA](https://arxiv.org/abs/2509.22643)
 
+6.  [言葉を介さず「物理的な思考（潜在空間）」で推論する最新VLA](https://arxiv.org/html/2610.17540v1)
 
 5.  https://www.alphaxiv.org/ja/abs/2611.32654
    
