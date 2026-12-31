@@ -60,17 +60,6 @@ https://arxiv.org/abs/2505.08787
 
 6.  [複雑な論理制約の下で、未知の障害物を推論・整理して進む](https://arxiv.org/abs/2606.06877)
 
-6. 3DFlowAction
-https://arxiv.org/abs/2506.06199
-7. HIL-SERL
-https://arxiv.org/abs/2410.21845
-8. Real2Sim2Real / Active Tactile Exploration
-• PhysTwin (Real2Sim2Real for Deformable Objects): https://arxiv.org/abs/2506.17972
-• Active Tactile Exploration (Tactile-Driven Real2Sim): https://arxiv.org/abs/2409.16287
-
-
-10. [2503.00779] Phantom: Training Robots Without Robots Using Only Human Videos
-
 1. Sleep
 https://arxiv.org/pdf/2606.03979
 2. TTT (Test-Time Training)
