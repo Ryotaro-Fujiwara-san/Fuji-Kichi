@@ -71,6 +71,13 @@ https://github.com/SakanaAI/continuous-thought-machines
 6. MambaInLlama
 https://arxiv.org/abs/2408.15237
 
+
+6. [https://arxiv.org/html/2508.21501v1](https://arxiv.org/html/2508.21501v1)
+
+
+6. https://arxiv.org/abs/2509.22643
+
+
 5.  https://www.alphaxiv.org/ja/abs/2611.32654
    
 6.  [量子強化学習(量子機械学習)](https://item.rakuten.co.jp/bookfan/bk-4910558322/?ultra_crid=bk-4910558322&scid=s_kwa_pla_unpaid_209183&srsltid=AY6E961RxW59Qn_2PMnXBF_9BPNBcV6HyOrsDQTWFrHd3vJ_anptJdsnpjI)
