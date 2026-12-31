@@ -47,17 +47,27 @@ https://youtu.be/qOAenK39gfs?si=6BnBq15Y5TOCuB49
 
 4. UniSkill
 https://arxiv.org/abs/2505.08787
-5. 3DFlowAction
+
+6. [論理（シンボル）× 少量のデータで長期タスクを解く](https://arxiv.org/html/2508.21501v1)
+
+
+6.  [行動の前に「頭の中で先読み・探索」する推論型VLA](https://arxiv.org/abs/2509.22643)
+
+6.  [言葉を介さず「物理的な思考（潜在空間）」で推論する最新VLA](https://arxiv.org/html/2610.17540v1)
+
+6.  [複雑な論理制約の下で、未知の障害物を推論・整理して進む](https://arxiv.org/abs/2606.06877))
+
+6. 3DFlowAction
 https://arxiv.org/abs/2506.06199
-6. HIL-SERL
+7. HIL-SERL
 https://arxiv.org/abs/2410.21845
-7. Real2Sim2Real / Active Tactile Exploration
+8. Real2Sim2Real / Active Tactile Exploration
 • PhysTwin (Real2Sim2Real for Deformable Objects): https://arxiv.org/abs/2506.17972
 • Active Tactile Exploration (Tactile-Driven Real2Sim): https://arxiv.org/abs/2409.16287
 
-8. https://arxiv.org/pdf/2502.19417
+9. https://arxiv.org/pdf/2502.19417
 
-9. [2503.00779] Phantom: Training Robots Without Robots Using Only Human Videos
+10. [2503.00779] Phantom: Training Robots Without Robots Using Only Human Videos
 
 1. Sleep
 https://arxiv.org/pdf/2606.03979
@@ -70,16 +80,6 @@ https://github.com/SamsungSAILMontreal/TinyRecursiveModels
 https://github.com/SakanaAI/continuous-thought-machines
 6. MambaInLlama
 https://arxiv.org/abs/2408.15237
-
-
-6. [論理（シンボル）× 少量のデータで長期タスクを解く](https://arxiv.org/html/2508.21501v1)
-
-
-6.  [行動の前に「頭の中で先読み・探索」する推論型VLA](https://arxiv.org/abs/2509.22643)
-
-6.  [言葉を介さず「物理的な思考（潜在空間）」で推論する最新VLA](https://arxiv.org/html/2610.17540v1)
-
-6.  [複雑な論理制約の下で、未知の障害物を推論・整理して進む](https://arxiv.org/abs/2606.06877))
 
 5.  https://www.alphaxiv.org/ja/abs/2611.32654
    
