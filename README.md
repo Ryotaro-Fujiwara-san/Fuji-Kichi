@@ -79,6 +79,8 @@ https://arxiv.org/abs/2408.15237
 
 6.  [言葉を介さず「物理的な思考（潜在空間）」で推論する最新VLA](https://arxiv.org/html/2610.17540v1)
 
+6.  [複雑な論理制約の下で、未知の障害物を推論・整理して進む](https://arxiv.org/abs/2606.06877))
+
 5.  https://www.alphaxiv.org/ja/abs/2611.32654
    
 6.  [量子強化学習(量子機械学習)](https://item.rakuten.co.jp/bookfan/bk-4910558322/?ultra_crid=bk-4910558322&scid=s_kwa_pla_unpaid_209183&srsltid=AY6E961RxW59Qn_2PMnXBF_9BPNBcV6HyOrsDQTWFrHd3vJ_anptJdsnpjI)
