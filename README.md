@@ -60,19 +60,8 @@ https://arxiv.org/abs/2505.08787
 
 6.  [複雑な論理制約の下で、未知の障害物を推論・整理して進む](https://arxiv.org/abs/2606.06877)
 
-1. Sleep
-https://arxiv.org/pdf/2606.03979
-2. TTT (Test-Time Training)
-[https://arxiv.org/abs/2407.04620](https://arxiv.org/pdf/2604.06169)
+6.  [継続学習](https://arxiv.org/pdf/2606.03979)
 
-4. TRM (Tiny Recursion Model)
-https://github.com/SamsungSAILMontreal/TinyRecursiveModels
-5. CTM (Continuous Thought Machine)
-https://github.com/SakanaAI/continuous-thought-machines
-6. MambaInLlama
-https://arxiv.org/abs/2408.15237
-
-5.  https://www.alphaxiv.org/ja/abs/2611.32654
    
 6.  [量子強化学習(量子機械学習)](https://item.rakuten.co.jp/bookfan/bk-4910558322/?ultra_crid=bk-4910558322&scid=s_kwa_pla_unpaid_209183&srsltid=AY6E961RxW59Qn_2PMnXBF_9BPNBcV6HyOrsDQTWFrHd3vJ_anptJdsnpjI)
 
