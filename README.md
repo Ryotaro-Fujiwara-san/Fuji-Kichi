@@ -72,10 +72,10 @@ https://github.com/SakanaAI/continuous-thought-machines
 https://arxiv.org/abs/2408.15237
 
 
-6. [https://arxiv.org/html/2508.21501v1](https://arxiv.org/html/2508.21501v1)
+6. [論理（シンボル）× 少量のデータで長期タスクを解く](https://arxiv.org/html/2508.21501v1)
 
 
-6. https://arxiv.org/abs/2509.22643
+6.[行動の前に「頭の中で先読み・探索」する推論型VLA]([2509.22643] VLA-Reasoner: Empowering Vision-Language-Action Models with Reasoning via Online Monte Carlo Tree Search)
 
 
 5.  https://www.alphaxiv.org/ja/abs/2611.32654
