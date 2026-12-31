@@ -48,6 +48,9 @@ https://youtu.be/qOAenK39gfs?si=6BnBq15Y5TOCuB49
 4. UniSkill
 https://arxiv.org/abs/2505.08787
 
+
+6. [言語修正](https://arxiv.org/pdf/2502.19417))
+
 6. [論理（シンボル）× 少量のデータで長期タスクを解く](https://arxiv.org/html/2508.21501v1)
 
 
@@ -65,7 +68,6 @@ https://arxiv.org/abs/2410.21845
 • PhysTwin (Real2Sim2Real for Deformable Objects): https://arxiv.org/abs/2506.17972
 • Active Tactile Exploration (Tactile-Driven Real2Sim): https://arxiv.org/abs/2409.16287
 
-9. https://arxiv.org/pdf/2502.19417
 
 10. [2503.00779] Phantom: Training Robots Without Robots Using Only Human Videos
 
