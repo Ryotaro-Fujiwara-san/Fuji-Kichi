@@ -49,7 +49,7 @@ https://youtu.be/qOAenK39gfs?si=6BnBq15Y5TOCuB49
 https://arxiv.org/abs/2505.08787
 
 
-6. [言語修正](https://arxiv.org/pdf/2502.19417))
+6. [言語修正](https://arxiv.org/pdf/2502.19417)
 
 6. [論理（シンボル）× 少量のデータで長期タスクを解く](https://arxiv.org/html/2508.21501v1)
 
@@ -58,7 +58,7 @@ https://arxiv.org/abs/2505.08787
 
 6.  [言葉を介さず「物理的な思考（潜在空間）」で推論する最新VLA](https://arxiv.org/html/2610.17540v1)
 
-6.  [複雑な論理制約の下で、未知の障害物を推論・整理して進む](https://arxiv.org/abs/2606.06877))
+6.  [複雑な論理制約の下で、未知の障害物を推論・整理して進む](https://arxiv.org/abs/2606.06877)
 
 6. 3DFlowAction
 https://arxiv.org/abs/2506.06199
