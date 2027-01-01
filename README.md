@@ -51,6 +51,9 @@ https://youtu.be/qOAenK39gfs?si=6BnBq15Y5TOCuB49
    
 6. [言語修正](https://arxiv.org/pdf/2502.19417)
 
+6. [TAMP（Task and Motion Planning）の全体像](https://prpl-group.com/tamp-learning-survey.pdf)
+
+
 6. [論理（シンボル）× 少量のデータで長期タスクを解く](https://arxiv.org/html/2508.21501v1)
 
 
