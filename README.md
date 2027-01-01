@@ -52,7 +52,7 @@ https://youtu.be/qOAenK39gfs?si=6BnBq15Y5TOCuB49
 
 ここから↓はGachi-kichi
 
-6. [ニューロシンボリック AIの全体像](https://neurosymbolic-ai-journal.com/system/files/nai-paper-981_0.pdf)
+1. [ニューロシンボリック AIの全体像](https://neurosymbolic-ai-journal.com/system/files/nai-paper-981_0.pdf)
 
 
 6. [ニューロシンボリックAIによる説明性が高い機械学習](https://community.ibm.com/community/user/japan/blogs/provision-ibm1/2024/02/27/vol99-0014-ai)
