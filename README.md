@@ -45,7 +45,7 @@ https://youtu.be/qOAenK39gfs?si=6BnBq15Y5TOCuB49
 
 1. [最後に読むこと(VLA)](https://huggingface.co/spaces/herooooooooo/vla-from-scratch#:~:text=4%20Teleoperation%20data%20and%20imitation%20learning.%20*,flow%20matching%20(flagship)%2015%20Mixed%2Dlayer%20KV%2Dcache%20attention.)
 
-6. [TAMP（Task and Motion Planning）の全体像](https://prpl-group.com/tamp-learning-survey.pdf)
+6. [ニューロシンボリック AIの全体像](https://neurosymbolic-ai-journal.com/system/files/nai-paper-981_0.pdf)
 
 6. [UniSkill(行動を見て学習)](https://arxiv.org/abs/2505.08787)
 
