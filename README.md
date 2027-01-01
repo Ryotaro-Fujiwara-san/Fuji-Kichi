@@ -60,6 +60,10 @@ https://youtu.be/qOAenK39gfs?si=6BnBq15Y5TOCuB49
 
 6. [ニューロシンボリックAIチュートリアル](https://github.com/neurosymbolic-learning/Neurosymbolic_Tutorial)
 
+
+6. [ニューロシンボリックAIのロボット転用](https://arxiv.org/pdf/2612.00082)
+
+
 6.  [量子強化学習(量子機械学習)](https://item.rakuten.co.jp/bookfan/bk-4910558322/?ultra_crid=bk-4910558322&scid=s_kwa_pla_unpaid_209183&srsltid=AY6E961RxW59Qn_2PMnXBF_9BPNBcV6HyOrsDQTWFrHd3vJ_anptJdsnpjI)
 
 
