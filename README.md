@@ -60,6 +60,8 @@ https://youtu.be/qOAenK39gfs?si=6BnBq15Y5TOCuB49
 
 6.  [複雑な論理制約の下で、未知の障害物を推論・整理して進む](https://arxiv.org/abs/2606.06877)
 
+6.  [推論時に「重み」自体を動的に更新するアプローチ（Test-Time Training）](https://arxiv.org/abs/2604.06169)
+
 6.  [継続学習](https://arxiv.org/pdf/2606.03979)
 
    
