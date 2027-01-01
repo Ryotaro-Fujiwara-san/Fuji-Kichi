@@ -47,21 +47,15 @@ https://youtu.be/qOAenK39gfs?si=6BnBq15Y5TOCuB49
 
 6. [ニューロシンボリック AIの全体像](https://neurosymbolic-ai-journal.com/system/files/nai-paper-981_0.pdf)
 
+
+6. [ニューロシンボリックAIによる説明性が高い機械学習](https://community.ibm.com/community/user/japan/blogs/provision-ibm1/2024/02/27/vol99-0014-ai)
+
 6. [UniSkill(行動を見て学習)](https://arxiv.org/abs/2505.08787)
 
    
 6. [言語修正](https://arxiv.org/pdf/2502.19417)
 
 ここから↓は補助・辞書
-
-6. [論理（シンボル）× 少量のデータで長期タスクを解く](https://arxiv.org/html/2508.21501v1)
-
-
-6.  [行動の前に「頭の中で先読み・探索」する推論型VLA](https://arxiv.org/abs/2509.22643)
-
-6.  [言葉を介さず「物理的な思考（潜在空間）」で推論する最新VLA](https://arxiv.org/html/2610.17540v1)
-
-6.  [複雑な論理制約の下で、未知の障害物を推論・整理して進む](https://arxiv.org/abs/2606.06877)
 
 6.  [推論時に「重み」自体を動的に更新するアプローチ（Test-Time Training）](https://arxiv.org/abs/2604.06169)
 
