@@ -45,14 +45,14 @@ https://youtu.be/qOAenK39gfs?si=6BnBq15Y5TOCuB49
 
 1. [最後に読むこと(VLA)](https://huggingface.co/spaces/herooooooooo/vla-from-scratch#:~:text=4%20Teleoperation%20data%20and%20imitation%20learning.%20*,flow%20matching%20(flagship)%2015%20Mixed%2Dlayer%20KV%2Dcache%20attention.)
 
+6. [TAMP（Task and Motion Planning）の全体像](https://prpl-group.com/tamp-learning-survey.pdf)
 
 6. [UniSkill(行動を見て学習)](https://arxiv.org/abs/2505.08787)
 
    
 6. [言語修正](https://arxiv.org/pdf/2502.19417)
 
-6. [TAMP（Task and Motion Planning）の全体像](https://prpl-group.com/tamp-learning-survey.pdf)
-
+ここから↓は補助・辞書
 
 6. [論理（シンボル）× 少量のデータで長期タスクを解く](https://arxiv.org/html/2508.21501v1)
 
