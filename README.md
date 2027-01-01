@@ -30,6 +30,8 @@ https://youtu.be/qOAenK39gfs?si=6BnBq15Y5TOCuB49
 
 ## 気になる論文
 
+ここから↓はKichi-kichi
+
 1. [まず最初にやること・読む本](https://techbookfest.org/product/gYKKXa0gFGc57GG9fRURqB?productVariantID=v8Ze7earE3cC8DkbQsmdK2)
 
 
@@ -48,7 +50,7 @@ https://youtu.be/qOAenK39gfs?si=6BnBq15Y5TOCuB49
 6.  [継続学習](https://arxiv.org/pdf/2606.03979)
 
 
-ここから↓は補助・辞書
+ここから↓はGachi-kichi
 
 6. [ニューロシンボリック AIの全体像](https://neurosymbolic-ai-journal.com/system/files/nai-paper-981_0.pdf)
 
@@ -64,7 +66,9 @@ https://youtu.be/qOAenK39gfs?si=6BnBq15Y5TOCuB49
 6.  [量子認知科学](https://www.psyarxiv.org/preprint/npebt/v1.pdf)
 
 
-   
+ ここから↓はライトセーバー
+ 6.  [ライトセーバーの基本](https://3dnchu.com/archives/retractable-lightsaber-v4/)
+
 
 
 
