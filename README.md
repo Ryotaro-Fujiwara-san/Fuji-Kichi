@@ -40,6 +40,9 @@ https://youtu.be/qOAenK39gfs?si=6BnBq15Y5TOCuB49
 
 6. [ニューロシンボリックAIによる説明性が高い機械学習](https://community.ibm.com/community/user/japan/blogs/provision-ibm1/2024/02/27/vol99-0014-ai)
 
+
+6. [ニューロシンボリックAIチュートリアル](https://github.com/neurosymbolic-learning/Neurosymbolic_Tutorial)
+
 6.  [量子強化学習(量子機械学習)](https://item.rakuten.co.jp/bookfan/bk-4910558322/?ultra_crid=bk-4910558322&scid=s_kwa_pla_unpaid_209183&srsltid=AY6E961RxW59Qn_2PMnXBF_9BPNBcV6HyOrsDQTWFrHd3vJ_anptJdsnpjI)
 
 
