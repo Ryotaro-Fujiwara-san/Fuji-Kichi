@@ -68,7 +68,7 @@ https://youtu.be/qOAenK39gfs?si=6BnBq15Y5TOCuB49
 
  ここから↓はライトセーバー
  
- 6.  [ライトセーバーの基本](https://3dnchu.com/archives/retractable-lightsaber-v4/)
+ 1.  [ライトセーバーの基本](https://3dnchu.com/archives/retractable-lightsaber-v4/)
 
 
 
