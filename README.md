@@ -37,6 +37,9 @@ https://youtu.be/qOAenK39gfs?si=6BnBq15Y5TOCuB49
 
 1. [球体型ロボットプロトタイプ](https://www.itmedia.co.jp/aiplus/article/2511/13/1251113101/)
 
+1.  [回路設計付無料3Dプリントソフト](https://www.tinkercad.com)
+
+1.  [より高度な3Dプリントソフト](https://cad-kenkyujo.com/onshape/)
 
 ここから↓はKichi-kichi
 
@@ -82,10 +85,6 @@ https://youtu.be/qOAenK39gfs?si=6BnBq15Y5TOCuB49
  
 1.  [ライトセーバーの基本](https://3dnchu.com/archives/retractable-lightsaber-v4/)
 
-1.  [回路設計付無料3Dプリントソフト](https://www.tinkercad.com)
-
-
-1.  [より高度な3Dプリントソフト](https://cad-kenkyujo.com/onshape/)
 
 
 
