@@ -4,7 +4,7 @@
 
 Inner Sky Labs株式会社を参考にする！
 
-資金調達はK-NIC( https://www.k-nic.jp/program/12097/ )を参考にする！
+資金調達はK-NIC( https://www.k-nic.jp/program/12097/ )やIPA(https://www.ipa.go.jp/jinzai/mitou/advanced/2027first/rqr7mi000000i5zg-att/koubo20261215.pdf)を参考にする！
 
 将来的にはエストニア・ニューヨーク・ロサンゼルス・シドニーに事業を展開する！
 
